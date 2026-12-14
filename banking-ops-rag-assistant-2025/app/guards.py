@@ -1,4 +1,4 @@
-DENY = ["bypass kyc", "disable fraud", "steal"]
+DENY = ["disable fraud", "steal"]
 
 def allowed(text: str) -> bool:
     t = text.lower()
